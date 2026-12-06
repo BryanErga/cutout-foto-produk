@@ -1,0 +1,17 @@
+# File sampah dari macOS dan drive exFAT
+.DS_Store
+._*
+
+# Pengaturan alat bantu pengembangan lokal
+.claude/
+
+# Laporan berisi identitas pribadi, dikumpulkan terpisah
+laporan/
+
+# Foto yang diunggah saat mencoba aplikasi. Hanya foto contoh yang ikut.
+uploads/asli/*
+uploads/hasil/*
+!uploads/asli/contoh-*
+!uploads/hasil/contoh-*
+!uploads/asli/.gitkeep
+!uploads/hasil/.gitkeep
